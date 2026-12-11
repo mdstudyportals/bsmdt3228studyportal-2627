@@ -1,13 +1,10 @@
-Immunohematology - Lecture — online update
+Immunohematology - Lecture — app version
 
-This is the first update in this format for this portal, so every piece is included (13). Next time only new or changed ones are.
-Students with the previous version download about 7.6 MB.
+Upload ALL of these files, unchanged, to one folder on a website that uses https (for example GitHub Pages).
+  index.html            the portal (still locked: only students on your class list can open it)
+  manifest.webmanifest  the app's name, colors and icons
+  sw.js                 keeps the portal on the device so it opens offline, and installs updates
+  icon-*.png, apple-touch-icon.png   the app icons
 
-Upload the whole "updates" folder to your GitHub repository published at https://mdstudyportals.github.io/bsmdt3228studyportal-2627/:
-github.com → your repository → Add file → Upload files → drag in the updates folder → Commit changes.
-Files already online stay as they are — nothing needs deleting first.
-
-It must end up at https://mdstudyportals.github.io/bsmdt3228studyportal-2627/updates/0obDiRylREPZ/latest.json
-Students' portals check that address when they're online and update themselves.
-
-A full copy (part-*.bin) is included for students whose portal is from before December 2026. Leave it out of the next update (untick the box) once everyone has updated.
+Students open the link, then install it: Android or computer (Chrome, Edge): the Install button; iPhone or iPad (Safari): Share > Add to Home Screen.
+To update: build again in the Portal Builder, download the app version, and upload the new files over the old ones.
